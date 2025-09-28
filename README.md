@@ -1,3 +1,3 @@
-# taptap
+# TapTap
 
-A new Flutter project.
+A Flutter-based mobile application showcasing custom UI, smooth navigation, and a personalized launcher icon.
